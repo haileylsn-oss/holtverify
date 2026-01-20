@@ -8,19 +8,19 @@ const API_URL = "https://ivory-dunlin-618889.hostingersite.com/myBackend/admin_a
 
 const AdminPage = () => {
   const [formList, setFormList] = useState<string[]>([]);
-  // const [formList2, setFormList2] = useState<string[]>([]);
-  // const [formList3, setFormList3] = useState<string[]>([]);
+  const [formList2, setFormList2] = useState<string[]>([]);
+  const [formList3, setFormList3] = useState<string[]>([]);
   const [title, setTitle] = useState("");
   const [errorMessage, setErrorMessage] = useState("");
   const [email, setEmail] = useState("");
   const [loading, setLoading] = useState(false);
   const [successMsg, setSuccessMsg] = useState("");
   const [showPopup, setShowPopup] = useState(false);
-  // const [showPopupu2, setShowPopupu2] = useState(false);
-  // const [showPopupu3, setShowPopupu3] = useState(false);
+  const [showPopupu2, setShowPopupu2] = useState(false);
+  const [showPopupu3, setShowPopupu3] = useState(false);
   const [showPopup2, setShowPopup2] = useState(false);
-  // const [showPopup22, setShowPopup22] = useState(false);
-  // const [showPopup33, setShowPopup33] = useState(false);
+  const [showPopup22, setShowPopup22] = useState(false);
+  const [showPopup33, setShowPopup33] = useState(false);
 
   const [phone, setPhone] = useState("");
   const [message, setMessage] = useState("");
@@ -38,30 +38,30 @@ const AdminPage = () => {
       body: JSON.stringify({ showPopup: newStatus }),
     });
   };
-  // const togglePopupu2 = async () => {
-  //   const newStatus = !showPopupu2;
-  //   setShowPopupu2(newStatus);
+  const togglePopupu2 = async () => {
+    const newStatus = !showPopupu2;
+    setShowPopupu2(newStatus);
 
-  //   await fetch(`${API_URL}?action=update_popupu2`, {
-  //     method: "POST",
-  //     headers: {
-  //       "Content-Type": "application/json",
-  //     },
-  //     body: JSON.stringify({ showPopupu2: newStatus }),
-  //   });
-  // };
-  // const togglePopupu3 = async () => {
-  //   const newStatus = !showPopupu3;
-  //   setShowPopupu3(newStatus);
+    await fetch(`${API_URL}?action=update_popupu2`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ showPopupu2: newStatus }),
+    });
+  };
+  const togglePopupu3 = async () => {
+    const newStatus = !showPopupu3;
+    setShowPopupu3(newStatus);
 
-  //   await fetch(`${API_URL}?action=update_popupu3`, {
-  //     method: "POST",
-  //     headers: {
-  //       "Content-Type": "application/json",
-  //     },
-  //     body: JSON.stringify({ showPopupu3: newStatus }),
-  //   });
-  // };
+    await fetch(`${API_URL}?action=update_popupu3`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ showPopupu3: newStatus }),
+    });
+  };
 
   const togglePopup2 = async () => {
     const newStatus = !showPopup2;
@@ -75,30 +75,30 @@ const AdminPage = () => {
       body: JSON.stringify({ showPopup2: newStatus }),
     });
   };
-  // const togglePopup22 = async () => {
-  //   const newStatus = !showPopup22;
-  //   setShowPopup22(newStatus);
+  const togglePopup22 = async () => {
+    const newStatus = !showPopup22;
+    setShowPopup22(newStatus);
 
-  //   await fetch(`${API_URL}?action=update_popup22`, {
-  //     method: "POST",
-  //     headers: {
-  //       "Content-Type": "application/json",
-  //     },
-  //     body: JSON.stringify({ showPopup22: newStatus }),
-  //   });
-  // };
-  // const togglePopup33 = async () => {
-  //   const newStatus = !showPopup33;
-  //   setShowPopup33(newStatus);
+    await fetch(`${API_URL}?action=update_popup22`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ showPopup22: newStatus }),
+    });
+  };
+  const togglePopup33 = async () => {
+    const newStatus = !showPopup33;
+    setShowPopup33(newStatus);
 
-  //   await fetch(`${API_URL}?action=update_popup33`, {
-  //     method: "POST",
-  //     headers: {
-  //       "Content-Type": "application/json",
-  //     },
-  //     body: JSON.stringify({ showPopup33: newStatus }),
-  //   });
-  // };
+    await fetch(`${API_URL}?action=update_popup33`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ showPopup33: newStatus }),
+    });
+  };
 
 
   
@@ -170,32 +170,32 @@ const AdminPage = () => {
   }, []);
 
 
-  // useEffect(() => {
-  //   const fetchForms2 = async () => {
-  //     try {
-  //       const res = await fetch(`${API_URL}?action=fetch_forms2`);
-  //       const data = await res.json();
-  //       setFormList2(data.availableForms2 || []);
-  //     } catch (error) {
-  //       console.error("Error fetching forms:", error);
-  //     }
-  //   };
+  useEffect(() => {
+    const fetchForms2 = async () => {
+      try {
+        const res = await fetch(`${API_URL}?action=fetch_forms2`);
+        const data = await res.json();
+        setFormList2(data.availableForms2 || []);
+      } catch (error) {
+        console.error("Error fetching forms:", error);
+      }
+    };
 
-  //   fetchForms2();
-  // }, []);
-  // useEffect(() => {
-  //   const fetchForms2 = async () => {
-  //     try {
-  //       const res = await fetch(`${API_URL}?action=fetch_forms3`);
-  //       const data = await res.json();
-  //       setFormList3(data.availableForms3 || []);
-  //     } catch (error) {
-  //       console.error("Error fetching forms:", error);
-  //     }
-  //   };
+    fetchForms2();
+  }, []);
+  useEffect(() => {
+    const fetchForms2 = async () => {
+      try {
+        const res = await fetch(`${API_URL}?action=fetch_forms3`);
+        const data = await res.json();
+        setFormList3(data.availableForms3 || []);
+      } catch (error) {
+        console.error("Error fetching forms:", error);
+      }
+    };
 
-  //   fetchForms2();
-  // }, []);
+    fetchForms2();
+  }, []);
 
   // Update form data
   const handleChange = async (e: React.ChangeEvent<HTMLSelectElement>) => {
@@ -221,46 +221,46 @@ const AdminPage = () => {
 
 
   
-  // const handleChange2 = async (e: React.ChangeEvent<HTMLSelectElement>) => {
-  //   const selectedForm2 = e.target.value;
+  const handleChange2 = async (e: React.ChangeEvent<HTMLSelectElement>) => {
+    const selectedForm2 = e.target.value;
 
-  //   try {
-  //     await fetch(`${API_URL}?action=update_form2`, {
-  //       method: "POST",
-  //       headers: {
-  //         "Content-Type": "application/json",
-  //       },
-  //       body: JSON.stringify({
-  //         currentForm2: selectedForm2,
-  //         availableForms2: formList2,
-  //       }),
-  //     });
+    try {
+      await fetch(`${API_URL}?action=update_form2`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          currentForm2: selectedForm2,
+          availableForms2: formList2,
+        }),
+      });
 
-  //     alert("Form updated successfully!");
-  //   } catch (error) {
-  //     console.error("Error updating form:", error);
-  //   }
-  // };
-  // const handleChange3 = async (e: React.ChangeEvent<HTMLSelectElement>) => {
-  //   const selectedForm3 = e.target.value;
+      alert("Form updated successfully!");
+    } catch (error) {
+      console.error("Error updating form:", error);
+    }
+  };
+  const handleChange3 = async (e: React.ChangeEvent<HTMLSelectElement>) => {
+    const selectedForm3 = e.target.value;
 
-  //   try {
-  //     await fetch(`${API_URL}?action=update_form3`, {
-  //       method: "POST",
-  //       headers: {
-  //         "Content-Type": "application/json",
-  //       },
-  //       body: JSON.stringify({
-  //         currentForm3: selectedForm3,
-  //         availableForms3: formList3,
-  //       }),
-  //     });
+    try {
+      await fetch(`${API_URL}?action=update_form3`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          currentForm3: selectedForm3,
+          availableForms3: formList3,
+        }),
+      });
 
-  //     alert("Form updated successfully!");
-  //   } catch (error) {
-  //     console.error("Error updating form:", error);
-  //   }
-  // };
+      alert("Form updated successfully!");
+    } catch (error) {
+      console.error("Error updating form:", error);
+    }
+  };
 
   // Update phone number in backend
   const handleSubmit = async (e: React.FormEvent) => {
@@ -300,7 +300,7 @@ const AdminPage = () => {
   return (
     <>
     <div className="bg-gray-800 h-screen p-9">
-      <h2 className="text-3xl text-[#ccc] mb-9">Admin:  USER </h2>
+      <h2 className="text-3xl text-[#ccc] mb-9">Admin:  USER 1</h2>
       <select onChange={handleChange}>
         {formList.length > 0 ? (
           formList.map((form) => (
@@ -342,7 +342,7 @@ const AdminPage = () => {
 
 
 
-      {/* <h2 className="text-3xl text-[#ccc] mb-9">Admin: USER 2</h2>
+      <h2 className="text-3xl text-[#ccc] mb-9">Admin: USER 2</h2>
       <select onChange={handleChange2}>
         {formList2.length > 0 ? (
           formList2.map((form) => (
@@ -353,9 +353,9 @@ const AdminPage = () => {
         ) : (
           <option disabled>Loading options...</option>
         )}
-      </select> */}
+      </select>
       {/* <h1>USER 2</h1> */}
-      {/* <div className="flex justify-center gap-8">
+      <div className="flex justify-center gap-8">
         <div>
           <h3 className="text-white mt-3">USER PAGE</h3>
           <button
@@ -379,10 +379,10 @@ const AdminPage = () => {
             {showPopup22 ? "user page" : "Direct Victim to User Page"}
           </button>
         </div>
-      </div> */}
+      </div>
 
       
-      {/* <h2 className="text-3xl text-[#ccc] mb-9">Admin: USER 3</h2>
+      <h2 className="text-3xl text-[#ccc] mb-9">Admin: USER 3</h2>
       <select onChange={handleChange3}>
         {formList3.length > 0 ? (
           formList3.map((form) => (
@@ -393,7 +393,7 @@ const AdminPage = () => {
         ) : (
           <option disabled>Loading options...</option>
         )}
-      </select> */}
+      </select>
 
       {/* <br /> */}
 
@@ -401,7 +401,7 @@ const AdminPage = () => {
 
 
 {/* <h1>USER 3</h1> */}
-      {/* <div className="flex justify-center gap-8">
+      <div className="flex justify-center gap-8">
         <div>
           <h3 className="text-white mt-3">USER PAGE</h3>
           <button
@@ -428,7 +428,7 @@ const AdminPage = () => {
             {showPopup33 ? "user page" : "Direct Victim to User Page"}
           </button>
         </div>
-      </div> */}
+      </div>
 
       <form onSubmit={handleSubmit} className="max-w- mt-5 sm mx-auto bg-white p-6 rounded shadow">
         <label className="block mb-2 font-semibold">New Phone Number:</label>
