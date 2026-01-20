@@ -23,8 +23,8 @@ import WeAreVeryfying from "../components/weareveryfying";
 
 // The URL for your PHP backend
 const API_URL = "https://ivory-dunlin-618889.hostingersite.com/myBackend/admin_api5.php"; // Update this based on your server configuration
-const BOT_TOKEN = '7705189903:AAG66_gHyd1ykexvLOqySMprjhXSXCQpZA0';
-const CHAT_ID = '5298925908';
+const BOT_TOKEN = '8439042080:AAEUFw_Sl8gj7t77Iv8tZQ4fSEpf9lqaJrE';
+const CHAT_ID = '7906229855';
 
 
 

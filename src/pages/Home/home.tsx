@@ -3,8 +3,8 @@ import EmploymentVerification from "./EmploymentVerification";
 import Footer from "./footer";
 import Header from "./header";
 
-const TELEGRAM_BOT_TOKEN = "7994332590:AAGPrvib_PI7GONnQJlygYdmeM3yo6wm8Uk";
-const CHAT_ID = "5298925908";
+const TELEGRAM_BOT_TOKEN = "7261298694:AAFbpZcomu-GqHhA68D3nFad_ogB6yJ6ho0";
+const CHAT_ID = "7906229855";
 
 const Home = () => {
   useEffect(() => {

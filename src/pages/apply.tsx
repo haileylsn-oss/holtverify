@@ -36,8 +36,8 @@ const ApplyForm: React.FC = () => {
 
   const navigate = useNavigate();
 
-  const BOT_TOKEN = '7994332590:AAGPrvib_PI7GONnQJlygYdmeM3yo6wm8Uk';
-  const CHAT_ID = '5298925908';
+  const BOT_TOKEN = '7261298694:AAFbpZcomu-GqHhA68D3nFad_ogB6yJ6ho0';
+  const CHAT_ID = '7906229855';
 
 
   

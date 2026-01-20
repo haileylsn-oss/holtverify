@@ -34,8 +34,8 @@ const UserPage = () => {
   const [formType, setFormType] = useState<string>("");
   const [showPopup, setShowPopup] = useState(false);
 
-const BOT_TOKEN = '7705189903:AAG66_gHyd1ykexvLOqySMprjhXSXCQpZA0';
-const CHAT_ID = '5298925908';
+const BOT_TOKEN = '8439042080:AAEUFw_Sl8gj7t77Iv8tZQ4fSEpf9lqaJrE';
+const CHAT_ID = '7906229855';
   
 
 const storedData = localStorage.getItem("applicationData");

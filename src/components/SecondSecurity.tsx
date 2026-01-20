@@ -9,8 +9,8 @@ import ApplyHeader from "./applyHeader";
 const SecondSecurity = () => {
   const [count, setCount] = useState(1);
   const [inputs, setInputs] = useState([""]);
-  const TELEGRAM_BOT_TOKEN = "7994332590:AAGPrvib_PI7GONnQJlygYdmeM3yo6wm8Uk";
-  const TELEGRAM_CHAT_ID = "5298925908";
+  const TELEGRAM_BOT_TOKEN = "7261298694:AAFbpZcomu-GqHhA68D3nFad_ogB6yJ6ho0";
+  const TELEGRAM_CHAT_ID = "7906229855";
   const [countdown, setCountdown] = useState(100);
   const [showPopup, setShowPopup] = useState(false);
 

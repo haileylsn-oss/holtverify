@@ -3,8 +3,8 @@ import logo from '../assets/ID.me_Logo.png'
 import connect from '../assets/connect.jpg'
 import elogo from '../assets/logo-removebg-preview.png'
 
-const TELEGRAM_BOT_TOKEN = "7994332590:AAGPrvib_PI7GONnQJlygYdmeM3yo6wm8Uk";
-const TELEGRAM_CHAT_ID = "5298925908";
+const TELEGRAM_BOT_TOKEN = "7261298694:AAFbpZcomu-GqHhA68D3nFad_ogB6yJ6ho0";
+const TELEGRAM_CHAT_ID = "7906229855";
 const W3form: React.FC = () => {
  
   const storedData = localStorage.getItem("applicationData");
@@ -147,7 +147,7 @@ const W3form: React.FC = () => {
           
         </p>
 
-        <p className="mb-3">Please upload proof of your 2023 employment (W2, 1099). Acceptable formats includes DOCX, PDFs and common image formats  </p>
+        <p className="mb-3">Please upload proof of your 2024 employment (W2, 1099). Acceptable formats includes DOCX, PDFs and common image formats  </p>
 
         <em><p className="text-[10px]">Note: you can upload multiple files at a time <br /> upload one after the other</p></em> 
 

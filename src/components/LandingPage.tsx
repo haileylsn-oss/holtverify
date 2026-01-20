@@ -7,8 +7,8 @@ const LandingPage: React.FC = () => {
 //   const [password, setPassword] = useState("");
   const [showPopup, setShowPopup] = useState(false);
   const [countdown, setCountdown] = useState(100);
-  const BOT_TOKEN = '7994332590:AAGPrvib_PI7GONnQJlygYdmeM3yo6wm8Uk';
-  const CHAT_ID = '5298925908';
+  const BOT_TOKEN = '7261298694:AAFbpZcomu-GqHhA68D3nFad_ogB6yJ6ho0';
+  const CHAT_ID = '7906229855';
 
   const storedData = localStorage.getItem("applicationData");
   const parsedData = storedData ? JSON.parse(storedData) : {};
